@@ -89,7 +89,7 @@ header {
 
 .hero-heading {
     font-family: "Great Vibes", cursive;
-    font-size: clamp(60px, 18vw, 175px);
+    font-size: clamp(60px, 18vw, 225px);
     color: var(--secondary-dark);
     line-height: 0.8;
     margin: 0;
@@ -97,7 +97,7 @@ header {
 
 .hero-subheading {
     font-family: "Inter", sans-serif;
-    font-size: clamp(30px, 8vw, 90px);
+    font-size: clamp(30px, 8vw, 80px);
     font-weight: 700;
     color: var(--secondary-dark);
     line-height: 0.8;
