@@ -104,6 +104,11 @@ header {
     margin: 0;
 }
 
+.container-fluid{
+    padding-left: 30px;
+    padding-right: 30px
+}
+
 .projects-header {
     font-family: "Inter", sans-serif;
     font-size: 32px;
@@ -114,9 +119,22 @@ header {
 
 }
 
-.project .card-text {
-    font-family: "Source Serif 4"
+.projects .card {
+    height: 100%;
+    display: flex;
+    flex direction: column;
+}
 
+.projects .card-body .btn {
+    margin-top: auto;
+}
+
+.project-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
 }
 
 .about-me-header {
