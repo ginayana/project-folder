@@ -1,0 +1,270 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Demo Portfolio</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+        <!-- REQUIRED: Your Custom CSS-->
+        <link rel="stylesheet" href="css/style.css">
+
+        <!-- REQUIRED: Google Font API -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap" rel="stylesheet">
+    </head>
+
+    <body class="case-study-page">
+        <!-- Content will go here -->
+        <!-- Start of Header Section -->
+        <header>
+            <nav class="navbar navbar-expand-lg">
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html"><img src="images/Logo.png" alt="Logo" class="img-fluid"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <!-- Menu Links -->
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                        <li class="nav-item"><a class="nav-link" href="aboutme.html">About Me</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+        <!-- End of Header Section -->
+ 
+ 
+        <!-- Start of Project Overview Section-->
+        <section class="case-study-header">
+            <div class="container">
+                <h1 class="case-study-title">The Music Effect</h1>
+
+                <p class="case-study-caption">
+                    lorem ipsum
+                </p>
+
+                <div class="project-details">
+                    <div class="project-detail">
+                        <h3>Client</h3>
+                        <p>The Music Effect</p>
+                    </div>
+
+                    <div class="project-detail">
+                        <h3>Role</h3>
+                        <p>Content Creator & Campaign Manager</p>
+                    </div>
+
+                    <div class="project-detail">
+                        <h3>Deliverables</h3>
+                        <p>Social Media Strategy, Instagram Content & Profile Logo</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End of Project Overview Section-->
+
+        <!-- Start of Ideation Section-->
+         <section class="case-study-section">
+            <div class="container-fluid">
+                <div class="case-study-gallery">
+
+                    <!--IMAGE CAROUSEL - LEFT SIDE-->
+                    <div class="gallery-column">
+                        <div class="image-carousel">
+
+                            <img id="galleryImage"
+                                src="images/TME Sketches.jpeg"
+                                alt="Initial brainstorming">
+
+                            <button class="gallery-arrow prev"
+                                type="button"
+                                onclick="changeSlide(-1)">
+                                &#10094;
+                            </button>
+
+                            <button class="gallery-arrow next"
+                                type="button"
+                                onclick="changeSlide(1)">
+                                &#10095;
+                            </button>
+                        </div>
+
+                        <p id="galleryCaption" class="gallery-caption">
+                            Initial brainstorming for content and logo design
+                        </p>
+
+                        <p id="galleryCounter" class="gallery-counter">1 / 2</p>
+
+                    </div>
+
+                    <!--DESCRIPTION - RIGHT SIDE -->
+
+                    <div class="gallery-description">
+                        <h2>Ideation</h2>
+
+                        <p>
+                            lorem impsum
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+         </section>
+        <!-- End of Ideation Section-->
+
+
+        <!-- Start of Final Design Section-->
+         <section class="case-study-section">
+            <div class="container-fluid">
+                <div class="case-study-gallery flipped-gallery">
+
+                    <div class="gallery-description">
+                        <h2> Final Design</h2>
+
+                        <p>
+                            lorem ipsum
+                        </p>
+                    </div>
+
+                    <div class="gallery-column">
+                        <div class="image-carousel">
+
+                            <img id="finalGalleryImage"
+                                src="images/TME.png"
+                                alt="TME Logo">
+
+                            <button class="gallery-arrow prev"
+                                type="button"
+                                onclick="changeFinalSlide(-1)">
+                                &#10094;
+                            </button>
+
+                            <button class="gallery-arrow next"
+                                type="button"
+                                onclick="changeFinalSlide(1)">
+                                &#10095;
+                            </button>
+                        </div>
+
+                        <p id="finalGalleryCaption" class="gallery-caption">
+                            Final logo for the The Music Effect Instagram account
+                        </p>
+
+                        <p id="finalGalleryCounter" class="gallery-counter">1 / 3</p>
+                    </div>
+                </div>
+
+            </div>
+         </section>
+
+        <!-- End of Final Design Section-->
+
+         <!-- Start of Footer Section -->
+        <footer>
+            <div class="container">
+                <div class="row">
+                    <div class="one-half">
+                        <div class="text-left">
+                            <h3 class="footer-header">LET'S CONNECT</h3>
+                            <div class="d-flex flex-column align-items-start">
+                                <a class="btn btn-link" href="mailto:ginayana@hawaii.edu" role="button">Email</a>
+                                <a class="btn btn-link" href="https://www.instagram.com/themusiceffect.hi?vrfl=dXM4dHhldWt5ZWFi&utm_source=qr" role="button">Instagram</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </footer>
+        <!-- End of Footer Section -->
+
+
+        <!-- REQUIRED: Javascript -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+        <script>
+
+            const gallerySlides = [
+                {
+                    image: "images/TME Sketches.jpeg",
+                    alt: "Initial brainstorming",
+                    caption: "Initial brainstorming for content and logo design"
+                },
+
+                {
+                    image: "images/TME Style Guide.PNG",
+                    alt: "Style Guide",
+                    caption: "General style guide for this account"
+                }
+
+            ];
+        
+            let currentSlide = 0;
+
+            function showSlide(index) {
+                const image = document.getElementById("galleryImage");
+                const caption = document.getElementById("galleryCaption");
+                const counter = document.getElementById("galleryCounter");
+
+                currentSlide =
+                    (index + gallerySlides.length) % gallerySlides.length;
+
+                image.src = gallerySlides[currentSlide].image;
+                image.alt = gallerySlides[currentSlide].alt;
+                caption.textContent = gallerySlides[currentSlide].caption;
+                counter.textContent = (currentSlide + 1) + " / " + gallerySlides.length;
+            }
+
+            function changeSlide(direction) {
+                showSlide(currentSlide + direction);
+            }
+
+            const finalGallerySlides = [
+                {
+                    image: "images/TME.png",
+                    alt: "TME logo",
+                    caption: "Final logo for The Music Effect Instagram"
+                },
+
+                {
+                    image: "images/Research.png",
+                    alt: "Research graphic",
+                    caption: "Graphic of one of the research highlights"
+                },
+
+                {
+                    image: "images/Interview Graphic.JPG",
+                    alt: "Interview graphic",
+                    caption: "Graphic for the interview with current students"
+                }
+            ];
+
+            let currentFinalSlide = 0;
+
+            function showFinalSlide (index) {
+                const image = document.getElementById("finalGalleryImage");
+                const caption = document.getElementById("finalGalleryCaption");
+                const counter = document.getElementById("finalGalleryCounter");
+
+                currentFinalSlide =
+                    (index + finalGallerySlides.length) % finalGallerySlides.length;
+
+                image.src = finalGallerySlides[currentFinalSlide].image;
+                image.alt = finalGallerySlides[currentFinalSlide].alt;
+                caption.textContent = finalGallerySlides[currentFinalSlide].caption;
+                counter.textContent = (currentFinalSlide + 1) + " / " + finalGallerySlides.length;
+            }
+
+            function changeFinalSlide(direction) {
+                showFinalSlide(currentFinalSlide + direction);
+            }
+        </script>
+
+    </body>
+
+</html>
