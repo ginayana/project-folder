@@ -392,6 +392,7 @@ h1 {
     font-family: "Great Vibes";
     font-size: 155px;
     padding-bottom: 0%;
+    padding-top: 10%;
 }
 
 h2 {
@@ -418,7 +419,7 @@ h5 {
     font-family: "Source Serif 4";
     font-size: x-small;
     font-weight: 300;
-    padding-top: 5px;
+    padding-top: 0%;
 }
 h6 {
     font-family: "Source Serif 4";
