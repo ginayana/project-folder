@@ -158,6 +158,42 @@ header {
     text-align: start;
 }
 
+/*Transparent modal background */
+.modal-backdrop.show {
+    opacity: 0.55;
+    backdrop-filter: blur(8px);
+}
+
+/*Popup window*/
+
+#tmeModal .modal-content {
+    background-color: #F3F4F5;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+/*Popup size*/
+#tmeModal .modal-dialog {
+    max-width: 90%;
+    height: 90vh;
+}
+
+.case-study-frame {
+    width: 100%;
+    height: 90vh;
+    border: none;
+    display: block;
+}
+
+/*Close button*/
+#tmeModal .modal-close {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 10;
+}
+
 .case-study-intro {
     padding: 5em 0;
     background-color: var(--secondary-light);
