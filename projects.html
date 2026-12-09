@@ -69,7 +69,12 @@
                                 <div class="card-body d-flex flex-column">
                                     <h3 class="card-title">WEBSITE DESIGN PROJECT</h3>
                                     <p class="card-text">School Project Final to create an ecommerce style website for a hypothetical local business with fully designed pages.</p>
-                                    <a class="btn btn-primary mt-auto" href="projects.html" role="button">Learn More!</a>
+                                    <button type="button"
+                                            class="btn btn-primary"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#websiteModal">
+                                        Learn More!
+                                    </button>
                                 </div>
                             </div>
                         </div>
@@ -82,7 +87,12 @@
                                 <div class="card-body d-flex flex-column">
                                     <h3 class="card-title">REIMAGINED MOVIE POSTER</h3>
                                     <p class="card-text">Reimagining a unique movie poster for the popular children's movie "Coraline" by Laika Studios with a new & refreshed style.</p>
-                                    <a class="btn btn-primary mt-auto" href="projects.html" role="button">Learn More!</a>
+                                    <button type="button"
+                                            class="btn btn-primary"
+                                            data-bs-toggle="modal"
+                                            data-bs-target="#posterModal">
+                                        Learn More!
+                                    </button>
                                 </div>
                             </div>
                         </div>
@@ -111,6 +121,7 @@
         </footer>
         <!-- End of Footer Section -->
 
+        <!-- TME Modal Code-->
         <div class="modal fade" id="tmeModal" tabindex="-1">
             <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
                 <div class="modal-content">
@@ -127,7 +138,50 @@
                             class="case-study-frame">
                         </iframe>
                     </div>
+               </div>
+            </div>
+        </div>
+
+         <!-- Website Modal Code-->
+        <div class="modal fade" id="websiteModal" tabindex="-1">
+            <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <button type="button"
+                            class="btn-close modal-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Close">
+                    </button>
+
+                    <div class="modal-body p-0">
+                        <iframe
+                            src="website.html"
+                            title="Website Design"
+                            class="case-study-frame">
+                        </iframe>
+                    </div>
                 </div>
+            </div>
+        </div>
+
+        <!-- Poster Modal Code-->
+        <div class="modal fade" id="posterModal" tabindex="-1">
+            <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+                <div class="modal-content">
+                    <button type="button"
+                            class="btn-close modal-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Close">
+                    </button>
+
+                    <div class="modal-body p-0">
+                        <iframe
+                            src="poster.html"
+                            title="Poster Redesign"
+                            class="case-study-frame">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
         </div>
 
                 <!-- REQUIRED: Javascript -->
