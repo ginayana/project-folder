@@ -391,12 +391,14 @@ Typography
 h1 {
     font-family: "Great Vibes";
     font-size: 155px;
+    padding-bottom: 0%;
 }
 
 h2 {
     font-family: "Inter", sans-serif;
     font-size: 72px;
     font-weight: 700;
+    color: #1433a7;
 }
 
 h3 {
@@ -412,12 +414,16 @@ h4 {
     font-weight: 700;
     padding-top: 10px;
 }
-h5,
+h5 {
+    font-family: "Source Serif 4";
+    font-size: x-small;
+    font-weight: 300;
+    padding-top: 5px;
+}
 h6 {
-    /* Optional: Add letter spacing to all headings */
-    letter-spacing: 0.0rem;
-    /* Optional: Adjust font-weight to all headings */
-    font-weight: 800;
+    font-family: "Source Serif 4";
+    font-size: 13px;
+    font-weight: 425;
 }
 
 h2 {
@@ -426,9 +432,11 @@ h2 {
 }
 
 p {
-    font-family: "Source Serif 4";
-    font-size: 20px;
+    font-family: "Inter";
+    font-size: medium;
+    font-weight: 350;
 }
+
 .display-1 {
     /* Optional: Customizes display-1 style based on my Figma UI kit */
     font-weight: 800;
